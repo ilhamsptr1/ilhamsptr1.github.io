@@ -1,0 +1,14 @@
+{
+    "version": "8.4.3",
+    "build": 1191,
+    "buildNumber": 1191,
+    "versionCode": 112,
+    "tag": "v8.4.3",
+    "title": "IMusic v8.4.3 (build#1191)",
+    "apkName": "IMusic-Release-v8.4.3-b1191.apk",
+    "apkSizeBytes": 23748148,
+    "apkUrl": "https://imusic.web.id/IMusic-Release.apk",
+    "downloadUrl": "https://imusic.web.id/IMusic-Release.apk",
+    "htmlUrl": "https://imusic.web.id",
+    "changelog": "v8.4.3 - Penyempurnaan Mini-Player Bar & Bottom Tab Bar 100% Apple Music iOS: (1) Geometri mini-player kapsul 54dp dengan cover 36dp berjarak rapi (radius 7dp + hairline border) sehingga tidak lagi menyentuh kurva tepi kapsul; (2) Permukaan frosted dark glass matte (#1E1E21, 94%) dengan rim specular tipis netral, menghapus pita putih berkabut dan garis cyan serta menambahkan fade scrim gelap di belakang dock; (3) Proporsi tipografi judul/artis dan ukuran tombol Putar/Berikutnya (19dp & 27x18dp) disamakan dengan Apple Music, dengan jarak presisi 8dp ke bottom bar dan sejajar 0px saat mode scroll-collapsed; (4) Bottom tab bar bersih tanpa kotak outline abu-abu statis, ikon solid seragam (Beranda, Baru, Perpus, Cari) dengan baseline dan ukuran teks konsisten."
+}
