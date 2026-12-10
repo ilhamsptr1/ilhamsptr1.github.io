@@ -1,0 +1,14 @@
+{
+    "version": "8.4.10",
+    "build": 1198,
+    "buildNumber": 1198,
+    "versionCode": 119,
+    "tag": "v8.4.10",
+    "title": "IMusic v8.4.10 (build#1198)",
+    "apkName": "IMusic-Release-v8.4.10-b1198.apk",
+    "apkSizeBytes": 23063964,
+    "apkUrl": "https://imusic.web.id/IMusic-Release.apk",
+    "downloadUrl": "https://imusic.web.id/IMusic-Release.apk",
+    "htmlUrl": "https://imusic.web.id",
+    "changelog": "v8.4.10 - Perbaikan menyeluruh kualitas audio agar suara penuh, hangat, dan tidak lagi cempreng di semua lagu: (1) Mengembalikan SPATIALIZATION_BEHAVIOR_AUTO secara default sehingga tuning speaker & earphone bawaan perangkat (Dolby Atmos, Dirac, Mi Sound, SoundAlive) aktif kembali layaknya Apple Music & Spotify; (2) Menghapus paksaan ENCODING_PCM_FLOAT pada DefaultAudioSink sehingga output kembali ke 16-bit Linear PCM standar dan seluruh AudioProcessorChain Audio Lab (Equalizer, Bass Boost, Spatial, Reverb, Loudness, Vocal Sing, Crossmix) aktif penuh kembali; (3) Mengganti Android LoudnessEnhancer (kompresor DRC yang membuat bass tipis dan vokal tajam) dengan normalisasi gain linear transparan di ReplayGainTags + CrossmixClockSink; (4) Reset otomatis mode Vocal Sing saat cold-start, perbaikan reuse direct ByteBuffer DSP tanpa alokasi berulang, dan pembacaan PCM little-endian eksplisit."
+}
