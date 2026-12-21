@@ -1,0 +1,14 @@
+{
+    "version": "8.4.14",
+    "build": 1202,
+    "buildNumber": 1202,
+    "versionCode": 123,
+    "tag": "v8.4.14",
+    "title": "IMusic v8.4.14 (build#1202)",
+    "apkName": "IMusic-Release-v8.4.14-b1202.apk",
+    "apkSizeBytes": 22985388,
+    "apkUrl": "https://imusic.web.id/IMusic-Release.apk",
+    "downloadUrl": "https://imusic.web.id/IMusic-Release.apk",
+    "htmlUrl": "https://imusic.web.id",
+    "changelog": "v8.4.14 - Perbaikan perilaku gulir header Beranda: judul Beranda dan tombol profil di bagian atas kini ikut bergulir hilang mulus saat halaman digulir ke bawah tanpa menempel di atas layar, disertai gradasi halus pada status bar agar ikon sistem tetap terbaca jelas, dan muncul kembali saat kembali ke bagian atas."
+}
